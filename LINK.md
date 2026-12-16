@@ -1,1 +1,1 @@
-https://teams-tell-san-craps.trycloudflare.com
+https://structural-rest-declared-origins.trycloudflare.com
