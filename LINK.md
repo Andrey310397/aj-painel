@@ -1,1 +1,1 @@
-https://totals-announcements-investors-generators.trycloudflare.com
+https://teams-tell-san-craps.trycloudflare.com
