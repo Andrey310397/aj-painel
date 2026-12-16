@@ -1,1 +1,1 @@
-https://decreased-commissions-monitors-embassy.trycloudflare.com
+https://thinkpad-ours-garlic-vocabulary.trycloudflare.com
