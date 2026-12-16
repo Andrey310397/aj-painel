@@ -1,1 +1,1 @@
-https://structural-rest-declared-origins.trycloudflare.com
+https://core-ordered-somehow-loan.trycloudflare.com
