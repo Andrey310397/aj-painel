@@ -1,1 +1,1 @@
-https://manufacturer-especially-assets-administrator.trycloudflare.com
+https://advert-crown-session-seasons.trycloudflare.com
