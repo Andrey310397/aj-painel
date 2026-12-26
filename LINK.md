@@ -1,1 +1,1 @@
-https://are-scenarios-optimal-corp.trycloudflare.com
+https://respiratory-remark-ryan-guided.trycloudflare.com
