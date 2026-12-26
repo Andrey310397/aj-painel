@@ -1,1 +1,1 @@
-https://respiratory-remark-ryan-guided.trycloudflare.com
+https://api.trycloudflare.com
