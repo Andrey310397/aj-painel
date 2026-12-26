@@ -1,1 +1,1 @@
-https://paint-organizer-scanner-album.trycloudflare.com
+https://blanket-bars-determining-give.trycloudflare.com
