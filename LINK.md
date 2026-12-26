@@ -1,1 +1,1 @@
-https://madonna-petition-hook-fantasy.trycloudflare.com
+https://are-scenarios-optimal-corp.trycloudflare.com
