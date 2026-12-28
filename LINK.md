@@ -1,1 +1,1 @@
-https://bent-pink-lamps-outputs.trycloudflare.com
+https://blvd-tion-looksmart-examining.trycloudflare.com
