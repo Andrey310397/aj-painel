@@ -1,1 +1,1 @@
-https://closest-suite-ira-scoring.trycloudflare.com
+https://garbage-solar-working-physical.trycloudflare.com
